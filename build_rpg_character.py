@@ -56,6 +56,8 @@ def create_character(name, strength, intelligence, charisma):
     elif strength < 1 or intelligence < 1 or charisma < 1:
         return "All stats should be no less than 1"
     elif strength > 4 or intelligence > 4 or charisma > 4:
-        print("All stats should be no more than 4")
+        return "All stats should be no more than 4"
+    elif strength + intelligence + charisma != 7:
+        print("The character should start with 7 points.")
 
-create_character("Earl", 5, 2, 4)
+create_character("Earl", 3, 2, 4)
