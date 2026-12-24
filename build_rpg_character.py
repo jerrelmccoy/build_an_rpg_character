@@ -45,6 +45,8 @@ def create_character(name, strength, intelligence, charisma):
     if not isinstance(name, str):
         return "The character name should be a string."
     elif name == "":
-        print("The character should have a name")
-        
-create_character("", 4, 2, 1)
+        return "The character should have a name."
+    elif len(name) > 10:
+        print("The character name is too long")
+
+create_character("Michelangelo", 4, 2, 1)
