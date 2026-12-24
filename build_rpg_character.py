@@ -39,3 +39,6 @@ Note: While str and int are common abbreviations for the stats, Python also uses
 
 full_dot = '●'
 empty_dot = '○'
+
+def create_character(name, strength, intelligence, charisma):
+    pass
