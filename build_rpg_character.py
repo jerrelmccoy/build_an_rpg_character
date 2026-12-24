@@ -43,6 +43,8 @@ empty_dot = '○'
 def create_character(name, strength, intelligence, charisma):
 
     if not isinstance(name, str):
-        print("The character name should be a string.")
-
-create_character(123, 4, 2, 1)
+        return "The character name should be a string."
+    elif name == "":
+        print("The character should have a name")
+        
+create_character("", 4, 2, 1)
