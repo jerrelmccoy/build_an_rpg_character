@@ -50,14 +50,15 @@ def create_character(name, strength, intelligence, charisma):
         return "The character name is too long"
     elif " " in name:
         return "The character name should not contain spaces."
-
-    if not isinstance(strength, int) or not isinstance(intelligence, int) or not isinstance(charisma, int):
+    elif not isinstance(strength, int) or not isinstance(intelligence, int) or not isinstance(charisma, int):
         return "All stats should be integers"
     elif strength < 1 or intelligence < 1 or charisma < 1:
         return "All stats should be no less than 1"
     elif strength > 4 or intelligence > 4 or charisma > 4:
         return "All stats should be no more than 4"
     elif strength + intelligence + charisma != 7:
-        print("The character should start with 7 points.")
+        return "The character should start with 7 points."
+    else:
+        print(f"{name}\nSTR \nINT \nCHA ")
 
-create_character("Earl", 3, 2, 4)
+create_character("Earl", 1, 3, 3)
