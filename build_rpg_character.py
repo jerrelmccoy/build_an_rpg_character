@@ -47,6 +47,9 @@ def create_character(name, strength, intelligence, charisma):
     elif name == "":
         return "The character should have a name."
     elif len(name) > 10:
-        print("The character name is too long")
+        return "The character name is too long"
+    elif " " in name:
+        print("The character name should not contain spaces.")
+    
 
-create_character("Michelangelo", 4, 2, 1)
+create_character("Billy Joe", 4, 2, 1)
