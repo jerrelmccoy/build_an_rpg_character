@@ -52,6 +52,8 @@ def create_character(name, strength, intelligence, charisma):
         return "The character name should not contain spaces."
 
     if not isinstance(strength, int) or not isinstance(intelligence, int) or not isinstance(charisma, int):
-        print("All stats should be integers")    
+        return "All stats should be integers"
+    elif strength < 1 or intelligence < 1 or charisma < 1:
+        print("All stats should be no less than 1")
 
-create_character("Earl", 4, 2, "p")
+create_character("Earl", 4, 2, 0)
