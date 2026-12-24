@@ -59,6 +59,6 @@ def create_character(name, strength, intelligence, charisma):
     elif strength + intelligence + charisma != 7:
         return "The character should start with 7 points."
     else:
-        print(f"{name}\nSTR {full_dot * strength}\nINT {full_dot * intelligence}\nCHA {full_dot * charisma}")
+        print(f"{name}\nSTR {full_dot * strength}{empty_dot * (10 - strength)}\nINT {full_dot * intelligence}{empty_dot * (10 - intelligence)}\nCHA {full_dot * charisma}{empty_dot * (10 - charisma)}")
 
 create_character("Earl", 1, 3, 3)
